@@ -1,0 +1,19 @@
+# Fichiers temporaires
+*.tmp
+*.log
+*.swp
+*~
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Fichiers IDE
+.vscode/
+.idea/
+*.iml
+
+# Fichiers de sauvegarde
+*.bak
+*.backup
+
